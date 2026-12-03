@@ -1,0 +1,8 @@
+{
+  "records": 200,
+  "employees": 100,
+  "missing": 40,
+  "flagged": 54,
+  "completeness": 80.0,
+  "exposure": 1040
+}

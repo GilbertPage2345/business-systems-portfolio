@@ -1,0 +1,201 @@
+record_id,employee_id,employee_name,item_code,description,category,physical_label,storage_vendor,location,upload_date,record_status,resolution_status,estimated_relabel_cost
+REC-0001,EMP-001,Alex Miller,AST-0001,Office Equipment assigned to employee,Office Equipment,AST-0001,Metro Records,Chicago,2025-07-24 00:00:00,Verified,Resolved,26.0
+REC-0002,EMP-002,Jordan Miller,AST-0002,Headset assigned to employee,Headset,AST-0002,Northstar Storage,Remote,2025-03-01 00:00:00,Verified,Resolved,26.0
+REC-0003,EMP-003,Taylor Miller,AST-0003,Tablet assigned to employee,Tablet,AST-0003,Northstar Storage,Austin,2025-08-25 00:00:00,Verified,Resolved,26.0
+REC-0004,EMP-004,Morgan Miller,AST-0004,Tablet assigned to employee,Tablet,AST-0004,BluePeak Logistics,Boston,2025-07-31 00:00:00,Verified,Resolved,26.0
+REC-0005,EMP-005,Casey Miller,AST-0005,Keyboard assigned to employee,Keyboard,AST-0005,Civic Office Supply,Boston,2025-05-18 00:00:00,Verified,Resolved,26.0
+REC-0006,EMP-006,Riley Miller,AST-0006,Docking Station assigned to employee,Docking Station,AST-0006,BluePeak Logistics,New York,2025-02-11 00:00:00,Verified,Resolved,26.0
+REC-0007,EMP-007,Jamie Miller,AST-0007,Keyboard assigned to employee,Keyboard,AST-0007,Northstar Storage,Boston,2025-07-20 00:00:00,Verified,Resolved,26.0
+REC-0008,EMP-008,Avery Miller,AST-0008,Headset assigned to employee,Headset,AST-0008,Metro Records,Remote,2025-06-19 00:00:00,Verified,Resolved,26.0
+REC-0009,EMP-009,Cameron Miller,AST-0009,Laptop assigned to employee,Laptop,AST-0009,Civic Office Supply,Boston,2025-07-10 00:00:00,Verified,Resolved,26.0
+REC-0010,EMP-010,Drew Miller,AST-0010,Headset assigned to employee,Headset,AST-0010,BluePeak Logistics,New York,2025-06-17 00:00:00,Verified,Resolved,26.0
+REC-0011,EMP-011,Sam Miller,AST-0011,Tablet assigned to employee,Tablet,AST-0011,Metro Records,Austin,2025-01-10 00:00:00,Verified,Resolved,26.0
+REC-0012,EMP-012,Robin Miller,AST-0012,Mouse assigned to employee,Mouse,AST-0012,Metro Records,Remote,2025-03-06 00:00:00,Verified,Resolved,26.0
+REC-0013,EMP-013,Quinn Miller,AST-0013,,Keyboard,AST-0013,Metro Records,Remote,2025-09-14 00:00:00,Needs review,Open,26.0
+REC-0014,EMP-014,Parker Miller,AST-0014,Laptop assigned to employee,Laptop,AST-0014,Northstar Storage,Remote,2025-01-18 00:00:00,Verified,Resolved,26.0
+REC-0015,EMP-015,Reese Miller,AST-0015,,Tablet,AST-0015,Metro Records,Remote,2025-03-30 00:00:00,Needs review,Open,26.0
+REC-0016,EMP-016,Skyler Miller,AST-0016,Mouse assigned to employee,Mouse,AST-0016,BluePeak Logistics,New York,2025-06-17 00:00:00,Verified,Resolved,26.0
+REC-0017,EMP-017,Charlie Miller,AST-0017,,Docking Station,AST-0017,Civic Office Supply,Remote,2025-07-19 00:00:00,Needs review,Open,26.0
+REC-0018,EMP-018,Emerson Miller,AST-0018,,Mouse,AST-0018,Metro Records,Boston,2025-09-02 00:00:00,Needs review,In progress,26.0
+REC-0019,EMP-019,Finley Miller,AST-0019,Keyboard assigned to employee,Keyboard,AST-0019,Northstar Storage,Chicago,2025-01-07 00:00:00,Verified,Resolved,26.0
+REC-0020,EMP-020,Rowan Miller,AST-0020,Laptop assigned to employee,Laptop,AST-0002,Civic Office Supply,Austin,2025-07-29 00:00:00,Needs review,Open,26.0
+REC-0021,EMP-021,Alex Johnson,AST-0021,Docking Station assigned to employee,Docking Station,AST-0021,BluePeak Logistics,New York,2025-09-28 00:00:00,Verified,Resolved,26.0
+REC-0022,EMP-022,Jordan Johnson,AST-0022,Docking Station assigned to employee,Docking Station,AST-0022,Civic Office Supply,New York,2025-05-30 00:00:00,Verified,Resolved,26.0
+REC-0023,EMP-023,Taylor Johnson,AST-0023,,Mobile Phone,AST-0023,Metro Records,Boston,2025-02-19 00:00:00,Needs review,Open,26.0
+REC-0024,EMP-024,Morgan Johnson,AST-0024,Mouse assigned to employee,Mouse,AST-0024,Northstar Storage,Chicago,2025-07-25 00:00:00,Verified,Resolved,26.0
+REC-0025,EMP-025,Casey Johnson,AST-0025,Headset assigned to employee,Headset,AST-0025,BluePeak Logistics,Chicago,2025-10-15 00:00:00,Verified,Resolved,26.0
+REC-0026,EMP-026,Riley Johnson,AST-0026,Laptop assigned to employee,Laptop,AST-0026,Metro Records,New York,2025-04-12 00:00:00,Verified,Resolved,26.0
+REC-0027,EMP-027,Jamie Johnson,AST-0027,Office Equipment assigned to employee,Office Equipment,AST-0027,Metro Records,Remote,2025-05-29 00:00:00,Verified,Resolved,26.0
+REC-0028,EMP-028,Avery Johnson,AST-0028,Mobile Phone assigned to employee,Mobile Phone,AST-0028,Metro Records,Chicago,2025-08-18 00:00:00,Verified,Resolved,26.0
+REC-0029,EMP-029,Cameron Johnson,AST-0029,Office Equipment assigned to employee,Office Equipment,AST-0029,Metro Records,Austin,2025-03-20 00:00:00,Verified,Resolved,26.0
+REC-0030,EMP-030,Drew Johnson,AST-0030,Mobile Phone assigned to employee,Mobile Phone,AST-0030,Civic Office Supply,Boston,2025-08-10 00:00:00,Verified,Resolved,26.0
+REC-0031,EMP-031,Sam Johnson,AST-0031,Keyboard assigned to employee,Keyboard,AST-0003,Northstar Storage,Boston,2025-09-28 00:00:00,Needs review,Open,26.0
+REC-0032,EMP-032,Robin Johnson,AST-0032,Monitor assigned to employee,Monitor,AST-0032,Metro Records,Austin,2025-03-02 00:00:00,Verified,Resolved,26.0
+REC-0033,EMP-033,Quinn Johnson,AST-0033,Mobile Phone assigned to employee,Mobile Phone,AST-0033,Metro Records,Remote,2025-06-23 00:00:00,Verified,Resolved,26.0
+REC-0034,EMP-034,Parker Johnson,AST-0034,,Docking Station,AST-0034,Northstar Storage,Boston,2025-09-14 00:00:00,Needs review,In progress,26.0
+REC-0035,EMP-035,Reese Johnson,AST-0035,,Laptop,AST-0035,Civic Office Supply,Boston,2025-08-04 00:00:00,Needs review,Open,26.0
+REC-0036,EMP-036,Skyler Johnson,AST-0036,Headset assigned to employee,Headset,AST-0036,Metro Records,Chicago,2025-07-08 00:00:00,Verified,Resolved,26.0
+REC-0037,EMP-037,Charlie Johnson,AST-0037,Monitor assigned to employee,Monitor,AST-0037,BluePeak Logistics,New York,2025-07-14 00:00:00,Verified,Resolved,26.0
+REC-0038,EMP-038,Emerson Johnson,AST-0038,Headset assigned to employee,Headset,AST-0038,Northstar Storage,Austin,2025-05-05 00:00:00,Verified,Resolved,26.0
+REC-0039,EMP-039,Finley Johnson,AST-0039,Tablet assigned to employee,Tablet,AST-0039,Northstar Storage,New York,2025-05-29 00:00:00,Verified,Resolved,26.0
+REC-0040,EMP-040,Rowan Johnson,AST-0040,Monitor assigned to employee,Monitor,AST-0040,Metro Records,Austin,2025-02-13 00:00:00,Verified,Resolved,26.0
+REC-0041,EMP-041,Alex Williams,AST-0041,Mobile Phone assigned to employee,Mobile Phone,AST-0041,Northstar Storage,New York,2025-06-26 00:00:00,Verified,Resolved,26.0
+REC-0042,EMP-042,Jordan Williams,AST-0042,Tablet assigned to employee,Tablet,AST-0042,Northstar Storage,Chicago,2025-10-05 00:00:00,Verified,Resolved,26.0
+REC-0043,EMP-043,Taylor Williams,AST-0043,Office Equipment assigned to employee,Office Equipment,AST-0043,BluePeak Logistics,Boston,2025-04-15 00:00:00,Verified,Resolved,26.0
+REC-0044,EMP-044,Morgan Williams,AST-0044,,Headset,AST-0044,BluePeak Logistics,Chicago,2025-01-07 00:00:00,Needs review,In progress,26.0
+REC-0045,EMP-045,Casey Williams,AST-0045,Monitor assigned to employee,Monitor,AST-0045,Civic Office Supply,Boston,2025-05-25 00:00:00,Verified,Resolved,26.0
+REC-0046,EMP-046,Riley Williams,AST-0046,Docking Station assigned to employee,Docking Station,AST-0046,Civic Office Supply,New York,2025-01-25 00:00:00,Verified,Resolved,26.0
+REC-0047,EMP-047,Jamie Williams,AST-0047,Keyboard assigned to employee,Keyboard,AST-0047,Metro Records,Austin,2025-05-28 00:00:00,Verified,Resolved,26.0
+REC-0048,EMP-048,Avery Williams,AST-0048,Mouse assigned to employee,Mouse,AST-0048,Civic Office Supply,New York,2025-06-21 00:00:00,Verified,Resolved,26.0
+REC-0049,EMP-049,Cameron Williams,AST-0049,Docking Station assigned to employee,Docking Station,AST-0049,Metro Records,Remote,2025-03-22 00:00:00,Verified,Resolved,26.0
+REC-0050,EMP-050,Drew Williams,AST-0050,Office Equipment assigned to employee,Office Equipment,AST-0050,Metro Records,Boston,2025-06-06 00:00:00,Verified,Resolved,26.0
+REC-0051,EMP-051,Sam Williams,AST-0051,Tablet assigned to employee,Tablet,AST-0051,Metro Records,Chicago,2025-01-07 00:00:00,Verified,Resolved,26.0
+REC-0052,EMP-052,Robin Williams,AST-0052,Mouse assigned to employee,Mouse,AST-0052,Civic Office Supply,New York,2025-09-26 00:00:00,Verified,Resolved,26.0
+REC-0053,EMP-053,Quinn Williams,AST-0053,Docking Station assigned to employee,Docking Station,AST-0053,Northstar Storage,Chicago,2025-06-16 00:00:00,Verified,Resolved,26.0
+REC-0054,EMP-054,Parker Williams,AST-0054,Keyboard assigned to employee,Keyboard,AST-0054,Northstar Storage,Austin,2025-07-21 00:00:00,Verified,Resolved,26.0
+REC-0055,EMP-055,Reese Williams,AST-0055,Monitor assigned to employee,Monitor,AST-0055,Metro Records,Chicago,2025-07-17 00:00:00,Verified,Resolved,26.0
+REC-0056,EMP-056,Skyler Williams,AST-0056,,Mobile Phone,AST-0056,BluePeak Logistics,Remote,2025-08-19 00:00:00,Needs review,In progress,26.0
+REC-0057,EMP-057,Charlie Williams,AST-0057,Keyboard assigned to employee,Keyboard,AST-0057,Northstar Storage,Austin,2025-10-02 00:00:00,Verified,Resolved,26.0
+REC-0058,EMP-058,Emerson Williams,AST-0058,Office Equipment assigned to employee,Office Equipment,AST-0058,Northstar Storage,Chicago,2025-01-12 00:00:00,Verified,Resolved,26.0
+REC-0059,EMP-059,Finley Williams,AST-0059,Monitor assigned to employee,Monitor,AST-0059,BluePeak Logistics,Boston,2025-04-22 00:00:00,Verified,Resolved,26.0
+REC-0060,EMP-060,Rowan Williams,AST-0060,Keyboard assigned to employee,Keyboard,AST-0060,Civic Office Supply,Boston,2025-08-31 00:00:00,Verified,Resolved,26.0
+REC-0061,EMP-061,Alex Brown,AST-0061,Office Equipment assigned to employee,Office Equipment,AST-0061,Metro Records,Chicago,2025-10-13 00:00:00,Verified,Resolved,26.0
+REC-0062,EMP-062,Jordan Brown,AST-0062,Headset assigned to employee,Headset,AST-0062,Metro Records,Austin,2025-06-04 00:00:00,Verified,Resolved,26.0
+REC-0063,EMP-063,Taylor Brown,AST-0063,Office Equipment assigned to employee,Office Equipment,AST-0063,Metro Records,Remote,2025-10-08 00:00:00,Verified,Resolved,26.0
+REC-0064,EMP-064,Morgan Brown,AST-0064,Monitor assigned to employee,Monitor,AST-0064,Northstar Storage,Boston,2025-01-14 00:00:00,Verified,Resolved,26.0
+REC-0065,EMP-065,Casey Brown,AST-0065,Keyboard assigned to employee,Keyboard,AST-0065,Metro Records,Remote,2025-10-25 00:00:00,Verified,Resolved,26.0
+REC-0066,EMP-066,Riley Brown,AST-0066,Monitor assigned to employee,Monitor,AST-0066,Civic Office Supply,New York,2025-08-13 00:00:00,Verified,Resolved,26.0
+REC-0067,EMP-067,Jamie Brown,AST-0067,Tablet assigned to employee,Tablet,AST-0067,Civic Office Supply,Chicago,2025-09-26 00:00:00,Verified,Resolved,26.0
+REC-0068,EMP-068,Avery Brown,AST-0068,,Monitor,AST-0068,BluePeak Logistics,Boston,2025-04-05 00:00:00,Needs review,In progress,26.0
+REC-0069,EMP-069,Cameron Brown,AST-0069,Laptop assigned to employee,Laptop,AST-0069,Civic Office Supply,Chicago,2025-07-18 00:00:00,Verified,Resolved,26.0
+REC-0070,EMP-070,Drew Brown,AST-0070,Mouse assigned to employee,Mouse,AST-0070,Metro Records,Remote,2025-01-29 00:00:00,Verified,Resolved,26.0
+REC-0071,EMP-071,Sam Brown,AST-0071,Mobile Phone assigned to employee,Mobile Phone,AST-0071,BluePeak Logistics,Chicago,2025-03-20 00:00:00,Verified,Resolved,26.0
+REC-0072,EMP-072,Robin Brown,AST-0072,,Laptop,AST-0072,Civic Office Supply,Remote,2025-03-14 00:00:00,Needs review,In progress,26.0
+REC-0073,EMP-073,Quinn Brown,AST-0073,Laptop assigned to employee,Laptop,AST-0073,Northstar Storage,New York,2025-09-07 00:00:00,Verified,Resolved,26.0
+REC-0074,EMP-074,Parker Brown,AST-0074,Office Equipment assigned to employee,Office Equipment,AST-0074,Northstar Storage,Austin,2025-02-23 00:00:00,Verified,Resolved,26.0
+REC-0075,EMP-075,Reese Brown,AST-0075,Mouse assigned to employee,Mouse,AST-0075,BluePeak Logistics,Austin,2025-09-20 00:00:00,Verified,Resolved,26.0
+REC-0076,EMP-076,Skyler Brown,AST-0076,,Laptop,AST-0076,Northstar Storage,Chicago,2025-04-04 00:00:00,Needs review,In progress,26.0
+REC-0077,EMP-077,Charlie Brown,AST-0077,Office Equipment assigned to employee,Office Equipment,AST-0077,Civic Office Supply,Chicago,2025-10-19 00:00:00,Verified,Resolved,26.0
+REC-0078,EMP-078,Emerson Brown,AST-0078,Docking Station assigned to employee,Docking Station,AST-0078,BluePeak Logistics,Boston,2025-02-13 00:00:00,Verified,Resolved,26.0
+REC-0079,EMP-079,Finley Brown,AST-0079,Office Equipment assigned to employee,Office Equipment,AST-0079,Northstar Storage,New York,2025-03-10 00:00:00,Verified,Resolved,26.0
+REC-0080,EMP-080,Rowan Brown,AST-0080,Keyboard assigned to employee,Keyboard,AST-0011,Northstar Storage,Austin,2025-10-18 00:00:00,Needs review,Open,26.0
+REC-0081,EMP-081,Alex Jones,AST-0081,Monitor assigned to employee,Monitor,AST-0081,Metro Records,Boston,2025-10-06 00:00:00,Verified,Resolved,26.0
+REC-0082,EMP-082,Jordan Jones,AST-0082,,Mobile Phone,AST-0082,Civic Office Supply,Boston,2025-05-06 00:00:00,Needs review,In progress,26.0
+REC-0083,EMP-083,Taylor Jones,AST-0083,Monitor assigned to employee,Monitor,AST-0083,Civic Office Supply,Remote,2025-01-08 00:00:00,Verified,Resolved,26.0
+REC-0084,EMP-084,Morgan Jones,AST-0084,Mobile Phone assigned to employee,Mobile Phone,AST-0084,Northstar Storage,Austin,2025-09-05 00:00:00,Verified,Resolved,26.0
+REC-0085,EMP-085,Casey Jones,AST-0085,,Monitor,AST-0085,Metro Records,New York,2025-06-20 00:00:00,Needs review,Open,26.0
+REC-0086,EMP-086,Riley Jones,AST-0086,Office Equipment assigned to employee,Office Equipment,AST-0086,Northstar Storage,Chicago,2025-10-19 00:00:00,Verified,Resolved,26.0
+REC-0087,EMP-087,Jamie Jones,AST-0087,,Keyboard,AST-0087,Northstar Storage,Boston,2025-06-02 00:00:00,Needs review,Open,26.0
+REC-0088,EMP-088,Avery Jones,AST-0088,Headset assigned to employee,Headset,AST-0088,Metro Records,Remote,2025-06-06 00:00:00,Verified,Resolved,26.0
+REC-0089,EMP-089,Cameron Jones,AST-0089,Keyboard assigned to employee,Keyboard,AST-0089,Civic Office Supply,Remote,2025-05-30 00:00:00,Verified,Resolved,26.0
+REC-0090,EMP-090,Drew Jones,AST-0090,Laptop assigned to employee,Laptop,AST-0090,BluePeak Logistics,Boston,2025-02-14 00:00:00,Verified,Resolved,26.0
+REC-0091,EMP-091,Sam Jones,AST-0091,,Headset,AST-0091,Civic Office Supply,New York,2025-08-05 00:00:00,Needs review,Open,26.0
+REC-0092,EMP-092,Robin Jones,AST-0092,Monitor assigned to employee,Monitor,AST-0092,BluePeak Logistics,Boston,2025-01-02 00:00:00,Verified,Resolved,26.0
+REC-0093,EMP-093,Quinn Jones,AST-0093,Office Equipment assigned to employee,Office Equipment,AST-0093,Northstar Storage,Boston,2025-02-24 00:00:00,Verified,Resolved,26.0
+REC-0094,EMP-094,Parker Jones,AST-0094,Office Equipment assigned to employee,Office Equipment,AST-0094,BluePeak Logistics,Remote,2025-05-10 00:00:00,Verified,Resolved,26.0
+REC-0095,EMP-095,Reese Jones,AST-0095,Docking Station assigned to employee,Docking Station,AST-0095,BluePeak Logistics,Austin,2025-09-12 00:00:00,Verified,Resolved,26.0
+REC-0096,EMP-096,Skyler Jones,AST-0096,Laptop assigned to employee,Laptop,AST-0096,BluePeak Logistics,New York,2025-03-28 00:00:00,Verified,Resolved,26.0
+REC-0097,EMP-097,Charlie Jones,AST-0097,Tablet assigned to employee,Tablet,AST-0097,Metro Records,Austin,2025-05-19 00:00:00,Verified,Resolved,26.0
+REC-0098,EMP-098,Emerson Jones,AST-0098,Keyboard assigned to employee,Keyboard,AST-0098,Metro Records,Boston,2025-08-18 00:00:00,Verified,Resolved,26.0
+REC-0099,EMP-099,Finley Jones,AST-0099,Headset assigned to employee,Headset,AST-0099,Civic Office Supply,Remote,2025-08-15 00:00:00,Verified,Resolved,26.0
+REC-0100,EMP-100,Rowan Jones,AST-0100,Headset assigned to employee,Headset,AST-0100,Metro Records,Boston,2025-02-05 00:00:00,Verified,Resolved,26.0
+REC-0101,EMP-001,Alex Miller,AST-0101,Mouse assigned to employee,Mouse,AST-0101,Civic Office Supply,Boston,2025-02-04 00:00:00,Verified,Resolved,26.0
+REC-0102,EMP-002,Jordan Miller,AST-0102,Headset assigned to employee,Headset,AST-0102,Civic Office Supply,Remote,2025-03-24 00:00:00,Verified,Resolved,26.0
+REC-0103,EMP-003,Taylor Miller,AST-0103,Docking Station assigned to employee,Docking Station,AST-0103,BluePeak Logistics,Chicago,2025-03-22 00:00:00,Verified,Resolved,26.0
+REC-0104,EMP-004,Morgan Miller,AST-0104,,Keyboard,AST-0104,Civic Office Supply,Austin,2025-09-10 00:00:00,Needs review,In progress,26.0
+REC-0105,EMP-005,Casey Miller,AST-0105,Tablet assigned to employee,Tablet,AST-0105,Civic Office Supply,New York,2025-09-22 00:00:00,Verified,Resolved,26.0
+REC-0106,EMP-006,Riley Miller,AST-0106,Laptop assigned to employee,Laptop,AST-0106,Metro Records,Boston,2025-04-18 00:00:00,Verified,Resolved,26.0
+REC-0107,EMP-007,Jamie Miller,AST-0107,,Monitor,AST-0107,Northstar Storage,Remote,2025-04-06 00:00:00,Needs review,Open,26.0
+REC-0108,EMP-008,Avery Miller,AST-0108,,Keyboard,AST-0108,Civic Office Supply,New York,2025-10-02 00:00:00,Needs review,In progress,26.0
+REC-0109,EMP-009,Cameron Miller,AST-0109,Office Equipment assigned to employee,Office Equipment,AST-0109,BluePeak Logistics,New York,2025-02-16 00:00:00,Verified,Resolved,26.0
+REC-0110,EMP-010,Drew Miller,AST-0110,Keyboard assigned to employee,Keyboard,AST-0110,BluePeak Logistics,New York,2025-05-17 00:00:00,Verified,Resolved,26.0
+REC-0111,EMP-011,Sam Miller,AST-0111,Monitor assigned to employee,Monitor,AST-0111,BluePeak Logistics,New York,2025-08-01 00:00:00,Verified,Resolved,26.0
+REC-0112,EMP-012,Robin Miller,AST-0112,Laptop assigned to employee,Laptop,AST-0112,Northstar Storage,New York,2025-09-07 00:00:00,Verified,Resolved,26.0
+REC-0113,EMP-013,Quinn Miller,AST-0113,Laptop assigned to employee,Laptop,AST-0113,Metro Records,Boston,2025-06-04 00:00:00,Verified,Resolved,26.0
+REC-0114,EMP-014,Parker Miller,AST-0114,Mobile Phone assigned to employee,Mobile Phone,AST-0114,Civic Office Supply,Chicago,2025-09-06 00:00:00,Verified,Resolved,26.0
+REC-0115,EMP-015,Reese Miller,AST-0115,Keyboard assigned to employee,Keyboard,AST-0115,Civic Office Supply,Boston,2025-08-09 00:00:00,Verified,Resolved,26.0
+REC-0116,EMP-016,Skyler Miller,AST-0116,Tablet assigned to employee,Tablet,AST-0116,Civic Office Supply,Remote,2025-06-10 00:00:00,Verified,Resolved,26.0
+REC-0117,EMP-017,Charlie Miller,AST-0117,Laptop assigned to employee,Laptop,AST-0117,Metro Records,New York,2025-09-24 00:00:00,Verified,Resolved,26.0
+REC-0118,EMP-018,Emerson Miller,AST-0118,,Keyboard,AST-0118,Northstar Storage,Chicago,2025-07-12 00:00:00,Needs review,In progress,26.0
+REC-0119,EMP-019,Finley Miller,AST-0119,Headset assigned to employee,Headset,AST-0119,Civic Office Supply,Boston,2025-03-26 00:00:00,Verified,Resolved,26.0
+REC-0120,EMP-020,Rowan Miller,AST-0120,,Laptop,AST-0120,Northstar Storage,Chicago,2025-10-05 00:00:00,Needs review,In progress,26.0
+REC-0121,EMP-021,Alex Johnson,AST-0121,Docking Station assigned to employee,Docking Station,AST-0108,Northstar Storage,New York,2025-09-08 00:00:00,Needs review,Open,26.0
+REC-0122,EMP-022,Jordan Johnson,AST-0122,Laptop assigned to employee,Laptop,AST-0122,Northstar Storage,Boston,2025-10-05 00:00:00,Verified,Resolved,26.0
+REC-0123,EMP-023,Taylor Johnson,AST-0123,Mobile Phone assigned to employee,Mobile Phone,AST-0123,Northstar Storage,Remote,2025-09-11 00:00:00,Verified,Resolved,26.0
+REC-0124,EMP-024,Morgan Johnson,AST-0124,Tablet assigned to employee,Tablet,AST-0112,Northstar Storage,Remote,2025-04-07 00:00:00,Needs review,Open,26.0
+REC-0125,EMP-025,Casey Johnson,AST-0125,Tablet assigned to employee,Tablet,AST-0125,BluePeak Logistics,Austin,2025-07-08 00:00:00,Verified,Resolved,26.0
+REC-0126,EMP-026,Riley Johnson,AST-0126,,Headset,AST-0126,BluePeak Logistics,Austin,2025-08-10 00:00:00,Needs review,In progress,26.0
+REC-0127,EMP-027,Jamie Johnson,AST-0127,,Monitor,AST-0127,Civic Office Supply,Boston,2025-04-07 00:00:00,Needs review,Open,26.0
+REC-0128,EMP-028,Avery Johnson,AST-0128,,Docking Station,AST-0128,Civic Office Supply,Remote,2025-09-08 00:00:00,Needs review,In progress,26.0
+REC-0129,EMP-029,Cameron Johnson,AST-0129,Docking Station assigned to employee,Docking Station,AST-0129,Civic Office Supply,Chicago,2025-07-25 00:00:00,Verified,Resolved,26.0
+REC-0130,EMP-030,Drew Johnson,AST-0130,Headset assigned to employee,Headset,AST-0130,Northstar Storage,Chicago,2025-01-19 00:00:00,Verified,Resolved,26.0
+REC-0131,EMP-031,Sam Johnson,AST-0131,Monitor assigned to employee,Monitor,AST-0131,Metro Records,Boston,2025-02-19 00:00:00,Verified,Resolved,26.0
+REC-0132,EMP-032,Robin Johnson,AST-0132,Mouse assigned to employee,Mouse,AST-0132,BluePeak Logistics,Chicago,2025-04-12 00:00:00,Verified,Resolved,26.0
+REC-0133,EMP-033,Quinn Johnson,AST-0133,,Mouse,AST-0133,BluePeak Logistics,Chicago,2025-08-10 00:00:00,Needs review,Open,26.0
+REC-0134,EMP-034,Parker Johnson,AST-0134,Keyboard assigned to employee,Keyboard,AST-0134,Metro Records,Chicago,2025-02-24 00:00:00,Verified,Resolved,26.0
+REC-0135,EMP-035,Reese Johnson,AST-0135,Mobile Phone assigned to employee,Mobile Phone,AST-0135,Northstar Storage,Chicago,2025-08-26 00:00:00,Verified,Resolved,26.0
+REC-0136,EMP-036,Skyler Johnson,AST-0136,Office Equipment assigned to employee,Office Equipment,AST-0136,BluePeak Logistics,Remote,2025-09-14 00:00:00,Verified,Resolved,26.0
+REC-0137,EMP-037,Charlie Johnson,AST-0137,Docking Station assigned to employee,Docking Station,AST-0105,Metro Records,Boston,2025-06-10 00:00:00,Needs review,Open,26.0
+REC-0138,EMP-038,Emerson Johnson,AST-0138,Office Equipment assigned to employee,Office Equipment,AST-0138,Civic Office Supply,Boston,2025-07-15 00:00:00,Verified,Resolved,26.0
+REC-0139,EMP-039,Finley Johnson,AST-0139,,Monitor,AST-0139,Civic Office Supply,Boston,2025-06-09 00:00:00,Needs review,Open,26.0
+REC-0140,EMP-040,Rowan Johnson,AST-0140,Mobile Phone assigned to employee,Mobile Phone,AST-0140,BluePeak Logistics,New York,2025-03-28 00:00:00,Verified,Resolved,26.0
+REC-0141,EMP-041,Alex Williams,AST-0141,Monitor assigned to employee,Monitor,AST-0141,BluePeak Logistics,New York,2025-03-02 00:00:00,Verified,Resolved,26.0
+REC-0142,EMP-042,Jordan Williams,AST-0142,Headset assigned to employee,Headset,AST-0142,BluePeak Logistics,Boston,2025-09-16 00:00:00,Verified,Resolved,26.0
+REC-0143,EMP-043,Taylor Williams,AST-0143,,Office Equipment,AST-0143,Northstar Storage,Remote,2025-07-04 00:00:00,Needs review,Open,26.0
+REC-0144,EMP-044,Morgan Williams,AST-0144,Headset assigned to employee,Headset,AST-0144,Northstar Storage,Austin,2025-08-06 00:00:00,Verified,Resolved,26.0
+REC-0145,EMP-045,Casey Williams,AST-0145,,Headset,AST-0145,Northstar Storage,Boston,2025-10-08 00:00:00,Needs review,Open,26.0
+REC-0146,EMP-046,Riley Williams,AST-0146,Mobile Phone assigned to employee,Mobile Phone,AST-0146,Northstar Storage,Remote,2025-10-15 00:00:00,Verified,Resolved,26.0
+REC-0147,EMP-047,Jamie Williams,AST-0147,Monitor assigned to employee,Monitor,AST-0147,Civic Office Supply,Boston,2025-06-28 00:00:00,Verified,Resolved,26.0
+REC-0148,EMP-048,Avery Williams,AST-0148,Docking Station assigned to employee,Docking Station,AST-0148,Civic Office Supply,Remote,2025-08-27 00:00:00,Verified,Resolved,26.0
+REC-0149,EMP-049,Cameron Williams,AST-0149,Office Equipment assigned to employee,Office Equipment,AST-0149,Civic Office Supply,New York,2025-03-18 00:00:00,Verified,Resolved,26.0
+REC-0150,EMP-050,Drew Williams,AST-0150,Mobile Phone assigned to employee,Mobile Phone,AST-0150,BluePeak Logistics,New York,2025-01-29 00:00:00,Verified,Resolved,26.0
+REC-0151,EMP-051,Sam Williams,AST-0151,,Docking Station,AST-0151,BluePeak Logistics,New York,2025-02-21 00:00:00,Needs review,Open,26.0
+REC-0152,EMP-052,Robin Williams,AST-0152,Monitor assigned to employee,Monitor,AST-0152,BluePeak Logistics,New York,2025-06-21 00:00:00,Verified,Resolved,26.0
+REC-0153,EMP-053,Quinn Williams,AST-0153,Docking Station assigned to employee,Docking Station,AST-0153,Metro Records,Austin,2025-06-06 00:00:00,Verified,Resolved,26.0
+REC-0154,EMP-054,Parker Williams,AST-0154,Mobile Phone assigned to employee,Mobile Phone,AST-0154,Civic Office Supply,Remote,2025-08-28 00:00:00,Verified,Resolved,26.0
+REC-0155,EMP-055,Reese Williams,AST-0155,,Docking Station,AST-0155,Metro Records,Chicago,2025-06-29 00:00:00,Needs review,Open,26.0
+REC-0156,EMP-056,Skyler Williams,AST-0156,Monitor assigned to employee,Monitor,AST-0156,Civic Office Supply,Remote,2025-02-05 00:00:00,Verified,Resolved,26.0
+REC-0157,EMP-057,Charlie Williams,AST-0157,Tablet assigned to employee,Tablet,AST-0157,Northstar Storage,Austin,2025-01-27 00:00:00,Verified,Resolved,26.0
+REC-0158,EMP-058,Emerson Williams,AST-0158,Docking Station assigned to employee,Docking Station,AST-0158,BluePeak Logistics,Austin,2025-05-06 00:00:00,Verified,Resolved,26.0
+REC-0159,EMP-059,Finley Williams,AST-0159,Office Equipment assigned to employee,Office Equipment,AST-0159,Civic Office Supply,Chicago,2025-07-21 00:00:00,Verified,Resolved,26.0
+REC-0160,EMP-060,Rowan Williams,AST-0160,Mobile Phone assigned to employee,Mobile Phone,AST-0160,Metro Records,Austin,2025-09-27 00:00:00,Verified,Resolved,26.0
+REC-0161,EMP-061,Alex Brown,AST-0161,Tablet assigned to employee,Tablet,AST-0123,BluePeak Logistics,Chicago,2025-08-27 00:00:00,Needs review,Open,26.0
+REC-0162,EMP-062,Jordan Brown,AST-0162,Mouse assigned to employee,Mouse,AST-0162,BluePeak Logistics,Chicago,2025-04-04 00:00:00,Verified,Resolved,26.0
+REC-0163,EMP-063,Taylor Brown,AST-0163,Monitor assigned to employee,Monitor,AST-0163,Civic Office Supply,New York,2025-01-26 00:00:00,Verified,Resolved,26.0
+REC-0164,EMP-064,Morgan Brown,AST-0164,,Office Equipment,AST-0164,BluePeak Logistics,Boston,2025-08-10 00:00:00,Needs review,In progress,26.0
+REC-0165,EMP-065,Casey Brown,AST-0165,,Mouse,AST-0165,Northstar Storage,Austin,2025-02-22 00:00:00,Needs review,Open,26.0
+REC-0166,EMP-066,Riley Brown,AST-0166,Docking Station assigned to employee,Docking Station,AST-0166,Civic Office Supply,Remote,2025-04-19 00:00:00,Verified,Resolved,26.0
+REC-0167,EMP-067,Jamie Brown,AST-0167,,Tablet,AST-0167,BluePeak Logistics,Boston,2025-02-11 00:00:00,Needs review,Open,26.0
+REC-0168,EMP-068,Avery Brown,AST-0168,,Mouse,AST-0168,BluePeak Logistics,Remote,2025-01-02 00:00:00,Needs review,In progress,26.0
+REC-0169,EMP-069,Cameron Brown,AST-0169,Mobile Phone assigned to employee,Mobile Phone,AST-0169,Civic Office Supply,Remote,2025-05-08 00:00:00,Verified,Resolved,26.0
+REC-0170,EMP-070,Drew Brown,AST-0170,,Monitor,AST-0170,Metro Records,Remote,2025-09-21 00:00:00,Needs review,In progress,26.0
+REC-0171,EMP-071,Sam Brown,AST-0171,,Headset,AST-0171,Northstar Storage,New York,2025-05-24 00:00:00,Needs review,Open,26.0
+REC-0172,EMP-072,Robin Brown,AST-0172,Headset assigned to employee,Headset,AST-0172,Northstar Storage,Austin,2025-06-13 00:00:00,Verified,Resolved,26.0
+REC-0173,EMP-073,Quinn Brown,AST-0173,Laptop assigned to employee,Laptop,AST-0173,Northstar Storage,Boston,2025-08-05 00:00:00,Verified,Resolved,26.0
+REC-0174,EMP-074,Parker Brown,AST-0174,,Tablet,AST-0174,Metro Records,Chicago,2025-10-18 00:00:00,Needs review,In progress,26.0
+REC-0175,EMP-075,Reese Brown,AST-0175,,Docking Station,AST-0175,Metro Records,Boston,2025-01-04 00:00:00,Needs review,Open,26.0
+REC-0176,EMP-076,Skyler Brown,AST-0176,Keyboard assigned to employee,Keyboard,AST-0176,BluePeak Logistics,Remote,2025-08-10 00:00:00,Verified,Resolved,26.0
+REC-0177,EMP-077,Charlie Brown,AST-0177,,Tablet,AST-0177,BluePeak Logistics,New York,2025-04-28 00:00:00,Needs review,Open,26.0
+REC-0178,EMP-078,Emerson Brown,AST-0178,Office Equipment assigned to employee,Office Equipment,AST-0178,Northstar Storage,Remote,2025-07-25 00:00:00,Verified,Resolved,26.0
+REC-0179,EMP-079,Finley Brown,AST-0179,Keyboard assigned to employee,Keyboard,AST-0179,Civic Office Supply,Remote,2025-01-13 00:00:00,Verified,Resolved,26.0
+REC-0180,EMP-080,Rowan Brown,AST-0180,Laptop assigned to employee,Laptop,AST-0180,BluePeak Logistics,Remote,2025-01-08 00:00:00,Verified,Resolved,26.0
+REC-0181,EMP-081,Alex Jones,AST-0181,,Headset,AST-0181,Northstar Storage,Austin,2025-07-06 00:00:00,Needs review,Open,26.0
+REC-0182,EMP-082,Jordan Jones,AST-0182,Laptop assigned to employee,Laptop,AST-0182,BluePeak Logistics,Remote,2025-09-17 00:00:00,Verified,Resolved,26.0
+REC-0183,EMP-083,Taylor Jones,AST-0183,Laptop assigned to employee,Laptop,AST-0183,Northstar Storage,Chicago,2025-05-16 00:00:00,Verified,Resolved,26.0
+REC-0184,EMP-084,Morgan Jones,AST-0184,Monitor assigned to employee,Monitor,AST-0184,Civic Office Supply,Austin,2025-08-31 00:00:00,Verified,Resolved,26.0
+REC-0185,EMP-085,Casey Jones,AST-0185,Monitor assigned to employee,Monitor,AST-0003,Civic Office Supply,Chicago,2025-07-16 00:00:00,Needs review,Open,26.0
+REC-0186,EMP-086,Riley Jones,AST-0186,Office Equipment assigned to employee,Office Equipment,AST-0186,Northstar Storage,New York,2025-01-02 00:00:00,Verified,Resolved,26.0
+REC-0187,EMP-087,Jamie Jones,AST-0187,Monitor assigned to employee,Monitor,AST-0187,Northstar Storage,Remote,2025-07-01 00:00:00,Verified,Resolved,26.0
+REC-0188,EMP-088,Avery Jones,AST-0188,Office Equipment assigned to employee,Office Equipment,AST-0188,Civic Office Supply,Remote,2025-03-13 00:00:00,Verified,Resolved,26.0
+REC-0189,EMP-089,Cameron Jones,AST-0189,Keyboard assigned to employee,Keyboard,AST-0189,Civic Office Supply,Chicago,2025-01-18 00:00:00,Verified,Resolved,26.0
+REC-0190,EMP-090,Drew Jones,AST-0190,Mobile Phone assigned to employee,Mobile Phone,AST-0190,Civic Office Supply,Remote,2025-10-06 00:00:00,Verified,Resolved,26.0
+REC-0191,EMP-091,Sam Jones,AST-0191,Monitor assigned to employee,Monitor,AST-0191,Civic Office Supply,Remote,2025-07-29 00:00:00,Verified,Resolved,26.0
+REC-0192,EMP-092,Robin Jones,AST-0192,Tablet assigned to employee,Tablet,AST-0192,Civic Office Supply,Boston,2025-01-13 00:00:00,Verified,Resolved,26.0
+REC-0193,EMP-093,Quinn Jones,AST-0193,Docking Station assigned to employee,Docking Station,AST-0193,Northstar Storage,New York,2025-02-07 00:00:00,Verified,Resolved,26.0
+REC-0194,EMP-094,Parker Jones,AST-0194,Mobile Phone assigned to employee,Mobile Phone,AST-0194,BluePeak Logistics,Boston,2025-08-12 00:00:00,Verified,Resolved,26.0
+REC-0195,EMP-095,Reese Jones,AST-0195,Docking Station assigned to employee,Docking Station,AST-0195,BluePeak Logistics,New York,2025-09-13 00:00:00,Verified,Resolved,26.0
+REC-0196,EMP-096,Skyler Jones,AST-0196,Docking Station assigned to employee,Docking Station,AST-0196,Northstar Storage,Remote,2025-08-09 00:00:00,Verified,Resolved,26.0
+REC-0197,EMP-097,Charlie Jones,AST-0197,Laptop assigned to employee,Laptop,AST-0197,Northstar Storage,New York,2025-03-23 00:00:00,Verified,Resolved,26.0
+REC-0198,EMP-098,Emerson Jones,AST-0198,Laptop assigned to employee,Laptop,AST-0198,BluePeak Logistics,Boston,2025-10-22 00:00:00,Verified,Resolved,26.0
+REC-0199,EMP-099,Finley Jones,AST-0199,Mobile Phone assigned to employee,Mobile Phone,AST-0199,BluePeak Logistics,Boston,2025-01-17 00:00:00,Verified,Resolved,26.0
+REC-0200,EMP-100,Rowan Jones,AST-0200,Laptop assigned to employee,Laptop,AST-0200,BluePeak Logistics,New York,2025-01-13 00:00:00,Verified,Resolved,26.0
