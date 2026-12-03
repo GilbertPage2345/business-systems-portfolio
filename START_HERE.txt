@@ -1,0 +1,9 @@
+WINDOWS QUICK START
+Extract the entire ZIP. Install Python from https://www.python.org/downloads/ if needed (py launcher required).
+Double-click START_ALL.bat. Internet is needed for initial dependency installation. Wait for servers to start; refresh browser tabs if needed.
+FieldOps: http://127.0.0.1:8030/
+Operations: http://127.0.0.1:8030/operations.html
+DoctorsToday independent scheduler: http://127.0.0.1:8020/
+AssetTrack: http://127.0.0.1:8501/
+Open index.html for offline portfolio pages. Close server windows to stop.
+Use synthetic data only. No public deployment or live LLM. Windows launcher has not been executed in this Linux environment.

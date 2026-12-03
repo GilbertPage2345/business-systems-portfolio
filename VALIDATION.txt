@@ -1,0 +1,6 @@
+Final capstone release checks
+DoctorsToday: 10 unit tests passed.
+AssetTrack: 2 pytest tests passed.
+FieldOps: 3 unit tests (four lifecycles, blocked starts, roster mismatch, metrics, forecast) — see test_fieldops.py.
+Python compilation passed.
+No visual browser or Windows launcher execution in this release. No public hosting, real-world forecast validation or external AI integration.
